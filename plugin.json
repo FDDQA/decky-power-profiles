@@ -11,6 +11,6 @@
       "steam-deck"
     ],
     "description": "Automatically switch per-game TDP and FPS profiles depending on AC power or battery status.",
-    "image": "https://raw.githubusercontent.com/FDDQA/decky-power-profiles/main/assets/logo.png"
+    "image": "https://raw.githubusercontent.com/FDDQA/decky-power-profiles/main/assets/screenshot.png"
   }
 }
