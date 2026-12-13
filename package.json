@@ -1,6 +1,6 @@
 {
   "name": "decky-power-profiles",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Per-game TDP and FPS profiles for Steam Deck, switching automatically based on power source.",
   "type": "module",
   "scripts": {
