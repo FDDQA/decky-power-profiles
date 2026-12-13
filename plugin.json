@@ -2,16 +2,13 @@
   "name": "Decky Power Profiles",
   "version": "0.2.0",
   "author": "FDDQA",
-  "flags": [
-    "_root"
-  ],
+  "flags": [],
   "api_version": 1,
   "publish": {
     "tags": [
       "utility",
       "performance",
-      "steam-deck",
-      "root"
+      "steam-deck"
     ],
     "description": "Automatically switch per-game TDP and FPS profiles depending on AC power or battery status.",
     "image": "https://raw.githubusercontent.com/FDDQA/decky-power-profiles/main/assets/logo.png"

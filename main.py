@@ -228,12 +228,19 @@ class Plugin:
             }
 
             path = self._get_profiles_path()
-            os.makedirs(os.path.dirname(path), exist_ok=True)
-
+            settings_dir = os.path.dirname(path)
             tmp_path = f"{path}.tmp"
-            with open(tmp_path, "w", encoding="utf-8") as f:
-                json.dump(profiles, f, indent=2)
-            os.replace(tmp_path, path)
+
+            try:
+                os.makedirs(settings_dir, exist_ok=True)
+                with open(tmp_path, "w", encoding="utf-8") as f:
+                    json.dump(profiles, f, indent=2)
+                os.replace(tmp_path, path)
+            except PermissionError as e:
+                raise PermissionError(
+                    f"Cannot write {path}. Fix ownership with: "
+                    f"sudo chown -R deck:deck {settings_dir}"
+                ) from e
 
             # Apply limits immediately if this game is currently running
             running_games = await self.get_running_games()

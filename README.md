@@ -18,7 +18,13 @@ Custom Decky Loader plugin for managing per-game TDP and FPS profiles with autom
 
 The plugin polls running Steam games and the power source every 2 seconds. When a game with a saved profile runs, it applies the TDP and FPS limit for the current power source (AC or battery) and restores the original TDP when the game exits. Profiles are stored in the plugin settings directory as `power_profiles.json`.
 
-The plugin runs with the Decky `_root` flag.
+The plugin runs as the `deck` user and does not require root.
+
+Upgrading from 0.2.0 or earlier (installed via `install.sh`, ran as root): if saving a profile fails with a permission error, run:
+
+```sh
+sudo chown -R deck:deck ~/homebrew/settings/decky-power-profiles
+```
 
 ## Quick Installation (One-Line Command)
 
